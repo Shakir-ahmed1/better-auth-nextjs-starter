@@ -83,7 +83,7 @@ export default function ResetPassword() {
                             />
                         </div>
                         <div className="grid gap-2">
-                            <Label htmlFor="password">Confirm password</Label>
+                            <Label htmlFor="confirmPassword">Confirm password</Label>
                             <Input
                                 id="confirmPassword"
                                 type="password"

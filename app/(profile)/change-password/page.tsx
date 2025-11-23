@@ -63,7 +63,7 @@ export default function ChangePassword() {
                 <CardContent>
                     <div className="grid gap-4">
                         <div className="grid gap-2">
-                            <Label htmlFor="password">Old password</Label>
+                            <Label htmlFor="oldPassword">Old password</Label>
                             <Input
                                 id="oldPassword"
                                 type="password"
@@ -76,7 +76,7 @@ export default function ChangePassword() {
                             />
                         </div>
                         <div className="grid gap-2">
-                            <Label htmlFor="password">New password</Label>
+                            <Label htmlFor="newPassword">New password</Label>
                             <Input
                                 id="newPassword"
                                 type="password"
@@ -89,7 +89,7 @@ export default function ChangePassword() {
                             />
                         </div>
                         <div className="grid gap-2">
-                            <Label htmlFor="password">Confirm password</Label>
+                            <Label htmlFor="confirmNewPassword">Confirm password</Label>
                             <Input
                                 id="confirmNewPassword"
                                 type="password"
